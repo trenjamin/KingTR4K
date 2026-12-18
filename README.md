@@ -106,15 +106,15 @@ Run `.\target\release\kingtr4k.exe config` to see the active data and cache path
 
 Environment variable and troubleshooting references are kept in the source tree (`docs/`, `apps/larp`, `launcher/`).
 
-## License and credits
+## Credits and license
 
-**KingTR4K — GTA 6 Port to PC made by Trenjamin Button, ROIDADDICT & 4k.**
+**KingTR4K — GTA 6 Port to PC — is made by Trenjamin Button, ROIDADDICT & 4k.** The crew built and maintains this port, its launcher, and its release packages.
 
 KingTR4K is licensed under **GPL-3.0-or-later**. Third-party source retains its upstream notices; see [`LICENSE`](LICENSE) and the license files under `third-party/`, `launcher/`, `crates/` and `shaders/replace/`. Publish each binary release alongside equivalent access to the complete corresponding source for that exact build at no additional charge, including its build scripts, shader sources, and launcher sources.
 
-### Upstream lineage and notices
+### Upstream credit and notices
 
-KingTR4K builds on the open `larp` lineage (GPL-3.0-or-later) and the work of the Xbox Series compatibility-layer community. Notices retained in the source files identify the original authors of adapted code, including:
+KingTR4K builds on open-source work from the Xbox Series compatibility-layer community and the open `larp` lineage (GPL-3.0-or-later). The projects below are credited as **upstream sources we adapted code, research and ideas from** — they are not the authors of KingTR4K. Notices retained in the source files identify the original authors, including:
 
 - **VIctory** by Marvisak and contributors — original Xbox Series compatibility layer concepts.
 - **XCL** by ivall and contributors — title behavior reference.
