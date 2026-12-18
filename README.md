@@ -2,7 +2,7 @@
 
 **GTA 6 Port to PC made by: Trenjamin Button, ROIDADDICT & 4k**
 
-**[💬 Join KingTR4K on Discord](https://discord.gg/2jmYm4kyJ5)** · **[github.com/trenjamin](https://github.com/trenjamin)**
+**[💬 Join KingTR4K on Discord](https://discord.gg/2jmYm4kyJ5)** · **[github.com/trenjamin](https://github.com/trenjamin)** · **[github.com/roidaddict](https://github.com/roidaddict)**
 
 KingTR4K is a high-performance standalone Windows x64 compatibility layer and desktop launcher for the Xbox Series title. It runs the game from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.
 
