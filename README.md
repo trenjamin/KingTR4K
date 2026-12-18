@@ -28,8 +28,8 @@ KingTR4K is a high-performance standalone Windows x64 compatibility layer and de
 The KingTR4K launcher can download this repository, build the runner for your PC and launch the game — no manual compile step.
 
 1. Install **KingTR4K-Setup.exe** (per-user install to `%LOCALAPPDATA%\KingTR4K`) or extract the portable package to a writable folder outside your game directory.
-2. Open the launcher. Select the **KingTR4K** runner.
-3. Click **Install / Update Source**. The launcher clones this repository (`https://github.com/trenjamin/KingTR4K`) with Git.
+2. Open the launcher and go to **Launch Game** - **KingTR4K** is the only runner listed.
+3. Click **Update Source**. The launcher clones this repository (`https://github.com/trenjamin/KingTR4K`) with Git.
 4. Click **Build**. The launcher installs the required tools when missing (Git, Visual Studio Build Tools with the C++ x64 workload and Windows SDK, Rust via rustup), then runs:
    - `set "RUSTFLAGS=-C target-cpu=x86-64-v3"`
    - `cargo build --release --locked -p larp`
