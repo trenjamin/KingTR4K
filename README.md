@@ -6,6 +6,8 @@
 
 KingTR4K is a high-performance standalone Windows x64 compatibility layer and desktop launcher for the Xbox Series title. It runs the game from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.
 
+Current port release: **v0.0.2** — port core updated to the latest upstream work (0.8.1, including the 0.8.0 redesign).
+
 **This repository and its release packages contain no original game files, game code, game assets, saves, caches, or proprietary SDK binaries.** Supply your own copy of the Xbox Series title. The project is independent of the game's developer and publisher. The layer uses replacement HLSL written by hand or adapted from the layer's own shader translation output. See [`shaders/replace/README.md`](shaders/replace/README.md) in the source tree.
 
 ## Community & support
@@ -65,7 +67,7 @@ Run `cargo build -j 1` to compile replacement shaders serially (up to four DXC w
 | Path | Purpose |
 | --- | --- |
 | `apps/larp` | Main runner executable (`kingtr4k.exe`) |
-| `crates/` | Runtime crates: core, PE loader, HLE, GPU/D3D12, shader translation, pipeline, formats, ultrawide, audio codecs |
+| `crates/` | Runtime crates: core, PE loader, HLE, GPU/D3D12, shader translation, pipeline, formats, overlays, ultrawide, audio codecs |
 | `shaders/replace/` | Replacement HLSL shaders and shader pack manifest sources |
 | `third-party/` | Bundled upstream sources (libdeflate, opus) with their licenses |
 | `scripts/get-runtimes.ps1` | Verified runtime downloader (D3D12 Agility SDK, DLSS, FSR, XeSS, Streamline, MFG-Unlocker, SDL3) |
@@ -93,15 +95,19 @@ Run `.\target\release\kingtr4k.exe config` to see the active data and cache path
 ## Features
 
 - **D3D12 on Windows** with enhanced barriers, SM 6.6, descriptor indexing and optional DXR hardware ray tracing.
-- **Shader translation and replacement pack:** translated HLSL plus hand-written replacement shaders compiled at build time by DXC.
-- **Upscalers and frame generation:** DLSS, FSR, XeSS, FSR frame generation, and native DLSS Frame Generation on RTX 20/30/40 via built-in MFG-Unlocker (with Streamline).
+- **Shader translation and replacement pack:** translated HLSL plus hand-written replacement shaders compiled at build time by DXC; the verified shader pack is staged beside `kingtr4k.exe`.
+- **Upscalers and frame generation:** DLSS (including DLSS 5 openNR with native 2x Frame Generation on RTX 40), FSR, XeSS, FSR frame generation, native DLSS Frame Generation on RTX 50 / RTX 40 without MFG-Unlocker, and the INT8 path on RTX 20/30.
+- **NVIDIA Image Scaling (NIS)** sharpening in linear HDR, alongside RCAS and CAS.
 - **HDR:** HDR10 output with launcher sliders for peak brightness, black level, overall brightness and HUD brightness (`LARP_HDR_PAPER_WHITE`).
 - **First-person FOV** (70°–120° on supported game builds) saved in settings.
-- **Native PC keyboard & mouse controls:** raw mouse aiming, context-aware driving/boat/aircraft bindings, partial trigger pressure keys, PC key-cap prompts and a live in-game `F10 → Controls` editor.
-- **Ultrawide** (21:9, 32:9 and custom shapes with HUD layout fixes), off by default.
+- **Native PC keyboard & mouse controls:** raw mouse aiming, context-aware driving/boat/aircraft bindings, partial trigger pressure keys, PC key-cap prompts and the in-game settings overlay.
+- **Redesigned F9 performance overlay:** compact translucent readout with displayed and real FPS, Frame Generation provider and multiplier, and a smoothed 12-second frame-time graph; Full mode keeps the detailed readout.
+- **Redesigned F10 in-game settings overlay:** mouse-friendly, translucent (40%–100% opacity), movable to any corner, resizable (75%–115%), with Graphics, Display, Controls, Key bindings and Advanced pages, live Frame Generation status and one-key **F11** warning dismissal.
+- **VRAM estimates:** calibrated VRAM range, per-setting VRAM info in the launcher, and a **Last run** badge comparing measured peak usage with the available budget.
+- **Ultrawide** (21:9, 32:9 and custom shapes with HUD layout fixes, native Auto resolution on ultrawide monitors), off by default.
 - **Post-processing & screen-effect toggles:** motion blur, depth of field, vignette, aim & speed vignette, dark screen edges, heat haze.
 - **Mods:** `.dll` and `.asi` mods in the `mods` folder beside the executable, managed from the launcher.
-- **Photo Mode PNG export**, **offline shader prewarming** (`prepare-shaders`), **long-frame hitch diagnostics** (`LARP_HITCH_MS`) and `F9` performance overlay.
+- **Photo Mode PNG export**, **offline shader prewarming** (`prepare-shaders`), **long-frame hitch diagnostics** (`LARP_HITCH_MS`) and the `F9` performance overlay.
 - **Launcher:** source download, build, runtime downloads, mod management, profile import/export and a **PC Setup** checklist (pagefile, GPU scheduling, shader cache, overlays, VRAM).
 
 Environment variable and troubleshooting references are kept in the source tree (`docs/`, `apps/larp`, `launcher/`).

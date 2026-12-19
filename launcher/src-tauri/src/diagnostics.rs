@@ -15,7 +15,7 @@ use tauri::{State, async_runtime};
 
 // The repository disables blank issues. Use the bug form's actual field IDs.
 pub(crate) const ISSUE_URL: &str = concat!(
-    "https://github.com/trenjamin/KingTR4K/issues/new?template=bug_report.yml",
+    "https://github.com/skuza-oss/vodka/issues/new?template=bug_report.yml",
     "&title=The%20game%20closed%20unexpectedly",
     "&what=The%20game%20closed%20unexpectedly.%20See%20diagnostics%20below.",
     "&logs=Review%20and%20paste%20the%20copied%20diagnostics%20here."
@@ -285,7 +285,7 @@ fn report(
                 active.push(format!("dlss_int8={}", opt.dlss_int8));
             }
             let memory = format!(
-                "est. {} / {} GB usable on {} GB",
+                "est. {:.1} / {:.1} GB usable on {:.1} GB",
                 fit.estimated_gb, fit.budget_gb, fit.total_vram_gb
             );
             let _ = writeln!(
