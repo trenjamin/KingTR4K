@@ -131,4 +131,4 @@ KingTR4K builds on open-source work from the Xbox Series compatibility-layer com
 - **Darner** by TrustNo1 and contributors — mouse/keyboard bindings and screen-effect hooks.
 - **DropItLikeItsHot**, **MiniXS**, **Boxon**, **larpcity/larp**, **Community Enhanced larp**, **GIMZZY**, **Tequila** (recompdev) and other community forks — ported correctness, stability, performance and shader-cache work.
 
-Additional contributor notices and PR attributions are preserved in source comments and file headers throughout the tree. Third-party licenses: `third-party/libdeflate-1.27/COPYING`, `third-party/opus-1.5.2/COPYING`, and notices shipped by the runtime downloader.
+Additional contributor notices and PR attributions are preserved in source comments and file headers throughout the tree. Third-party licenses: `third-party/libdeflate-1.27/COPYING`, `third-party/opus-1.5.2/COPYING`, and notices shipped by the runtime downloader. 
