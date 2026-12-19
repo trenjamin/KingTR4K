@@ -6,7 +6,7 @@
 
 KingTR4K is a high-performance standalone Windows x64 compatibility layer and desktop launcher for the Xbox Series title. It runs the game from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.
 
-Current port release: **v0.0.2** — port core updated to the latest upstream work (0.8.1, including the 0.8.0 redesign).
+Current port release: **v0.0.2** - port core updated to the latest work, including the redesigned performance and settings overlays.
 
 **This repository and its release packages contain no original game files, game code, game assets, saves, caches, or proprietary SDK binaries.** Supply your own copy of the Xbox Series title. The project is independent of the game's developer and publisher. The layer uses replacement HLSL written by hand or adapted from the layer's own shader translation output. See [`shaders/replace/README.md`](shaders/replace/README.md) in the source tree.
 

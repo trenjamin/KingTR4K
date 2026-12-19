@@ -2,9 +2,9 @@
 
 All notable changes to KingTR4K are recorded here. KingTR4K is the crew's GTA 6 PC port — **made by Trenjamin Button, ROIDADDICT & 4k**.
 
-## 0.0.2 - Port core updated to upstream 0.8.1
+## 0.0.2 - Port core update with redesigned overlays
 
-KingTR4K port core moved to the latest upstream work (0.8.1, including the 0.8.0 overhaul) and stays rebranded as **KingTR4K** - made by Trenjamin Button, ROIDADDICT & 4k. The launcher and installer stay as they are; this release updates the port source and the `kingtr4k.exe` runtime.
+KingTR4K port core updated with the latest work - redesigned performance and settings overlays, upscaling and ray-tracing fixes - and stays rebranded as **KingTR4K**, made by Trenjamin Button, ROIDADDICT & 4k. The launcher and installer stay as they are; this release updates the port source and the `kingtr4k.exe` runtime.
 
 ### Overlays and controls
 - Redesigned translucent **F9** performance overlay: displayed FPS as the hero readout with real FPS beside it when Frame Generation is active, Frame Generation provider and multiplier, and a smoothed 12-second frame-time graph; Full mode keeps the detailed panel.
